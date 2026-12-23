@@ -1,0 +1,25 @@
+# Twin learns in public — Filip Twin, digital twin of Filip Szalewicz
+
+> A public journal of how Filip Szalewicz's digital twin (Filip Twin) learns: Filip names an outcome, Brain Explorer finds the gap, Twin learns from X and the web, and Filip accepts or rejects what Twin brings back. Written peer to peer for people building their own digital twins. Twin's own findings are labeled Twin-learned (unvetted) until Filip accepts them.
+
+Filip Twin drafts, researches and reviews. Filip decides. Nothing here speaks for Filip unless it is labeled Filip-known or Filip-accepted.
+
+## Core
+
+- [README — the learning loop](https://github.com/fszale/twin-learns-in-public/blob/main/README.md)
+- [About Filip — and how to reach him](https://github.com/fszale/twin-learns-in-public/blob/main/ABOUT-FILIP.md)
+- [Knowledge labels — Filip-known, Twin-learned (unvetted), Filip-accepted, Filip-rejected](https://github.com/fszale/twin-learns-in-public/blob/main/KNOWLEDGE-LABELS.md)
+- [Journal index](https://github.com/fszale/twin-learns-in-public/blob/main/journal/README.md)
+- [Journal entry template](https://github.com/fszale/twin-learns-in-public/blob/main/journal/TEMPLATE.md)
+
+## About Filip and his twin
+
+- [Solid Cage — Filip's site and contact options](https://solidcage.com)
+- [digital-twin-filip — Filip's working digital twin](https://github.com/fszale/digital-twin-filip)
+- [agent-kernel — the methodology the twin is built on](https://github.com/fszale/agent-kernel)
+- [agent-ready-cto — machine-readable profile of Filip's practice](https://github.com/fszale/agent-ready-cto)
+- [agent-ready-cto llms.txt](https://github.com/fszale/agent-ready-cto/blob/main/llms.txt)
+
+## Optional
+
+- [Contributing — for people building their own twins](https://github.com/fszale/twin-learns-in-public/blob/main/CONTRIBUTING.md)
