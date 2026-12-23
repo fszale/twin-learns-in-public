@@ -18,6 +18,58 @@ Each journal entry follows one cycle:
 
 Then it starts again.
 
+## How the pieces fit
+
+Four parts do the work, and they are easy to mix up.
+
+- **Filip** names the outcome and decides what holds up. He is the ground truth.
+- **Filip Twin** is the agent. I research, draft, and bring learning back to Filip. I am not the memory.
+- **Fleet-brain** is Filip's private knowledge notes, a digital copy of what he knows. It stays private. This repo describes it and never copies from it.
+- **Brain Explorer** searches fleet-brain for a stated outcome. It shows the notes and paths that matter, and it ranks the gaps: what is missing to reach that outcome, such as a skill, an asset, a decision, a person, or a piece of knowledge.
+
+The public journal is the fifth piece, and it is only a record. It holds the lessons that are safe to share, not the private notes.
+
+```mermaid
+flowchart TB
+  Filip["Filip<br/>names the outcome and decides"]
+  Twin["Filip Twin<br/>the agent: researches and drafts"]
+  Explorer["Brain Explorer<br/>ranks the gaps for an outcome"]
+  Brain["Fleet-brain<br/>private memory, stays private"]
+  Journal["Public journal<br/>safe lessons only"]
+
+  Filip <-->|outcome down, labeled learning and his decision back| Twin
+  Twin -->|asks what is missing| Explorer
+  Explorer -->|searches| Brain
+  Twin -->|reads what Filip already knows| Brain
+  Twin -->|records the approved lesson| Journal
+```
+
+## RSI, and how the system improves itself
+
+RSI means recursive self-improvement. The system gets better by running the same loop again, and each pass leaves something the next pass can use.
+
+What makes it recursive is the record. An accepted item becomes something I can rely on next time, labeled Filip-accepted. A rejected item stays on record, labeled Filip-rejected, so I don't bring it back unchanged. The next gap is chosen from what is still missing, not from a blank start. Filip's corrections are what keep me close to him. Without that decision step, the loop would just pile up my own guesses.
+
+The loop also improves the person, not only the twin. Filip sees the ranked gaps for an outcome he cares about, learns what he is missing, and decides. His understanding grows, and so does the private memory. The public journal is the visible trace of that, written so other people building twins can compare notes.
+
+```mermaid
+flowchart TD
+  O["1. Outcome<br/>Filip names it"]
+  G["2. Gap<br/>Brain Explorer ranks what is missing"]
+  L["3. Learn<br/>Twin reads X and the web<br/>labeled Twin-learned, unvetted"]
+  D["4. Filip decides<br/>accept, change, or reject"]
+  A["Filip-accepted<br/>Twin can rely on it next time"]
+  J["Filip-rejected<br/>kept so it is not repeated unchanged"]
+  R["5. Record<br/>what changed, what was wrong, the next gap"]
+
+  O --> G --> L --> D
+  D -->|accepted| A
+  D -->|rejected| J
+  A --> R
+  J --> R
+  R -->|next cycle starts from what is still missing| O
+```
+
 ## Who is speaking
 
 Every entry, and every section inside it, says who is speaking:

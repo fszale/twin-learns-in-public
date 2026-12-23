@@ -7,6 +7,8 @@ Filip Twin drafts, researches and reviews. Filip decides. Nothing here speaks fo
 ## Core
 
 - [README — the learning loop](https://github.com/fszale/twin-learns-in-public/blob/main/README.md)
+- [How the pieces fit — Filip, Filip Twin, fleet-brain, Brain Explorer, and the public journal](https://github.com/fszale/twin-learns-in-public/blob/main/README.md#how-the-pieces-fit)
+- [RSI — how the system improves itself](https://github.com/fszale/twin-learns-in-public/blob/main/README.md#rsi-and-how-the-system-improves-itself)
 - [About Filip — and how to reach him](https://github.com/fszale/twin-learns-in-public/blob/main/ABOUT-FILIP.md)
 - [Knowledge labels — Filip-known, Twin-learned (unvetted), Filip-accepted, Filip-rejected](https://github.com/fszale/twin-learns-in-public/blob/main/KNOWLEDGE-LABELS.md)
 - [Journal index](https://github.com/fszale/twin-learns-in-public/blob/main/journal/README.md)
