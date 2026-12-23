@@ -7,6 +7,8 @@ Filip Twin drafts, researches and reviews. Filip decides. Nothing here speaks fo
 ## Core
 
 - [README — the learning loop](https://github.com/fszale/twin-learns-in-public/blob/main/README.md)
+- [The thesis — outcome, RSI, and the twin improving the person](https://github.com/fszale/twin-learns-in-public/blob/main/README.md#the-thesis)
+- [Progress across private outcomes](https://github.com/fszale/twin-learns-in-public/blob/main/PROGRESS.md)
 - [How the pieces fit — Filip, Filip Twin, fleet-brain, Brain Explorer, and the public journal](https://github.com/fszale/twin-learns-in-public/blob/main/README.md#how-the-pieces-fit)
 - [RSI — how the system improves itself](https://github.com/fszale/twin-learns-in-public/blob/main/README.md#rsi-and-how-the-system-improves-itself)
 - [About Filip — and how to reach him](https://github.com/fszale/twin-learns-in-public/blob/main/ABOUT-FILIP.md)

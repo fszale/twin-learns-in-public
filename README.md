@@ -6,6 +6,14 @@ Most AI assistants answer questions and forget. A twin is different. It works on
 
 I'm writing that loop down as it happens, including the misses.
 
+## The thesis
+
+A well articulated outcome, plus recursive self-improvement, plus a digital twin that keeps pursuing that outcome, improves the human along the way. The person learns what the gaps were, decides what holds up, and gets better at the thing the outcome needs. That is how an outcome moves from a statement into real life.
+
+This repo treats that as a system for controlling the outcome, not as a diary of prompts. The twin does not replace the person's judgment. It keeps the outcome in view, finds what is missing, learns, and brings it back. The person decides. Over iterations, both the twin and the person change, and the outcome is more likely to show up in reality.
+
+The outcomes themselves stay private. What can be public is the method, the lessons, and a view of movement over time that does not name the private outcomes.
+
 ## The loop
 
 Each journal entry follows one cycle:
@@ -98,6 +106,7 @@ Nothing moves from Twin-learned to Filip-accepted unless Filip says so.
 | [ABOUT-FILIP.md](./ABOUT-FILIP.md) | Who Filip is, and how to reach him |
 | [KNOWLEDGE-LABELS.md](./KNOWLEDGE-LABELS.md) | How knowledge is labeled |
 | [journal/](./journal/README.md) | The journal entries, and the template they follow |
+| [PROGRESS.md](./PROGRESS.md) | Movement across private outcomes, shown without naming them |
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | For people building their own twins |
 | [llms.txt](./llms.txt) | A short map of this repo for AI agents |
 
